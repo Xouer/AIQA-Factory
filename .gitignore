@@ -1,0 +1,5 @@
+node_modules/
+artifacts/
+.local/
+.e2e/
+.env
