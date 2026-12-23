@@ -1,5 +1,8 @@
 {
   "name":"aiqa-orders", "private":true, "type":"module", "engines":{"node":">=24.12"},
+  "version":"0.2.0",
+  "bin":{"aiqa":"bin/aiqa.ts"},
+  "files":["bin/", "scripts/ext-*.ts", "scripts/evidence.ts", "scripts/triage.ts", "scripts/heal-guard.ts", "scripts/sanitize-check.ts", "skills/", "roles/", "templates/", "LICENSE", "README.md"],
   "scripts":{
     "demo:broken":"node scripts/env.ts A", "demo:fixed":"node scripts/env.ts B",
     "demo:report":"node scripts/compare.ts", "demo:clean":"node scripts/env.ts clean",
@@ -15,7 +18,9 @@
     "regress":"node scripts/regress.ts",
     "history":"node scripts/history.ts",
     "sanitize:check":"node scripts/sanitize-check.ts",
-    "test":"node --test tests/*.test.ts"
+    "test":"node --test tests/*.test.ts",
+    "aiqa":"node bin/aiqa.ts",
+    "test:ext":"node --test tests/ext-*.test.ts"
   },
   "dependencies":{"e2e":"0.26.1","@e2e-dev/web":"0.17.2","pg":"8.23.1","@embedded-postgres/windows-x64":"17.12.0-beta.19"}
 }

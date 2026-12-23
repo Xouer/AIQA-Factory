@@ -11,6 +11,6 @@
     "noImplicitAny": false,
     "resolveJsonModule": true
   },
-  "include": ["scripts/**/*.ts", "tests/**/*.ts", "examples/**/*.ts", "e2e.config.ts"],
+  "include": ["scripts/**/*.ts", "tests/**/*.ts", "examples/**/*.ts", "e2e.config.ts", "bin/**/*.ts"],
   "exclude": ["node_modules", "artifacts", ".local"]
 }
